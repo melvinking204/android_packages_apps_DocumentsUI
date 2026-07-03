@@ -16,25 +16,20 @@
 
 <HorizontalScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:visibility="gone"
     android:scrollbars="none">
 
-    <!-- This additional FrameLayout layer is essential to make HorizontalScrollView work with the
-         marginHorizontal on the ChipGroup below, without this the scroll behavior is weird.
-         Alternatively we could use paddingHorizontal on the ChipGroup below to make it work with
-         HorizontalScrollView, but that cause a weird padding issue in RTL.
-    -->
     <FrameLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_width="0dp"
+        android:layout_height="0dp">
 
         <com.google.android.material.chip.ChipGroup
             android:id="@+id/search_chip_group"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginHorizontal="@dimen/main_container_padding_start"
-            android:paddingVertical="@dimen/search_chip_group_padding_vertical" />
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
 
     </FrameLayout>
 </HorizontalScrollView>

@@ -16,19 +16,19 @@
 
 <HorizontalScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:visibility="gone"
     android:scrollbars="none">
 
     <FrameLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" >
+        android:layout_width="0dp"
+        android:layout_height="0dp" >
 
         <LinearLayout
             android:id="@+id/search_chip_group"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/search_chip_group_margin"
-            android:layout_marginEnd="@dimen/search_chip_group_margin"/>
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
     </FrameLayout>
 </HorizontalScrollView>

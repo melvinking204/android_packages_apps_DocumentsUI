@@ -337,7 +337,7 @@ public abstract class BaseActivity
                         mInjector.debugHelper::toggleDebugMode,
                         cmdInterceptor);
 
-        ViewGroup chipGroup = findViewById(getRes(R.id.search_chip_group));
+        ViewGroup chipGroup = findViewById(getRes(R.id.search_chip_group)); if (chipGroup != null) { chipGroup.setVisibility(View.GONE); View parent = (View) chipGroup.getParent(); if (parent != null) { parent.setVisibility(View.GONE); View grandParent = (View) parent.getParent(); if (grandParent != null) { grandParent.setVisibility(View.GONE); } } }
         View searchOptionsView = null;
         if (isUseMaterial3FlagEnabled()) {
             searchOptionsView = findViewById(getRes(R.id.search_options_row));

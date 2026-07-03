@@ -444,9 +444,7 @@ public class SearchViewManager implements
             mMenuItem.setVisible(supportsSearch && (!stack.isRecents() || !mShowSearchBar));
         }
 
-        if (!isSearchV2Enabled()) {
-            mChipViewManager.setChipsRowVisible(supportsSearch && root.supportsMimeTypesSearch());
-        }
+        mChipViewManager.setChipsRowVisible(false);
     }
 
     /**
@@ -571,7 +569,7 @@ public class SearchViewManager implements
                     mSearchOptionsController.hide();
                 }
             }
-            mChipViewManager.setChipsRowVisible(SearchOptionsControls.CHIPS == controls);
+            mChipViewManager.setChipsRowVisible(false);
         }
     }
 
@@ -806,7 +804,7 @@ public class SearchViewManager implements
         }
 
         SearchHistoryManager.getInstance(
-                getCurrentContext().getApplicationContext()).addHistory(mCurrentSearch);
+            getCurrentContext().getApplicationContext()).addHistory(mCurrentSearch);
     }
 
     /**
@@ -821,7 +819,7 @@ public class SearchViewManager implements
         }
 
         SearchHistoryManager.getInstance(
-                getCurrentContext().getApplicationContext()).deleteHistory(history);
+            getCurrentContext().getApplicationContext()).deleteHistory(history);
     }
 
     private void logTextSearchMetric() {

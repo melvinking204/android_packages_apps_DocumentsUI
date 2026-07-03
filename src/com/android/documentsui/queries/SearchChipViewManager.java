@@ -124,6 +124,21 @@ public class SearchChipViewManager {
 
     public SearchChipViewManager(@NonNull ViewGroup chipGroup) {
         mChipGroup = chipGroup;
+        hideCompletely();
+    }
+
+    private void hideCompletely() {
+        if (mChipGroup != null) {
+            mChipGroup.setVisibility(View.GONE);
+            View parent = (View) mChipGroup.getParent();
+            if (parent != null) {
+                parent.setVisibility(View.GONE);
+                View grandParent = (View) parent.getParent();
+                if (grandParent != null) {
+                    grandParent.setVisibility(View.GONE);
+                }
+            }
+        }
     }
 
     /**
@@ -156,8 +171,7 @@ public class SearchChipViewManager {
      * @param show the value to show/hide the chips row.
      */
     public void setChipsRowVisible(boolean show) {
-        // if there is only one matched chip, hide the chip group.
-        mChipGroup.setVisibility(show && mChipGroup.getChildCount() > 1 ? View.VISIBLE : View.GONE);
+        hideCompletely();
     }
 
     /**
@@ -252,7 +266,7 @@ public class SearchChipViewManager {
      *
      * @param acceptMimeTypes use this values to filter chips
      */
-    public void updateChips(String[] acceptMimeTypes) {
+    public void updateChips(String[] acceptMimeTypes) { if (true) { mChipGroup.removeAllViews(); hideCompletely(); return; }
         if (mIsFirstUpdateChipsReady && Arrays.equals(mCurrentUpdateMimeTypes, acceptMimeTypes)) {
             return;
         }
@@ -284,6 +298,7 @@ public class SearchChipViewManager {
         reorderCheckedChips(null /* clickedChip */, false /* hasAnim */);
         mIsFirstUpdateChipsReady = true;
         mCurrentUpdateMimeTypes = acceptMimeTypes;
+        hideCompletely();
     }
 
     private void addChipToGroup(ViewGroup group, SearchChipData data, LayoutInflater inflater) {
@@ -301,10 +316,26 @@ public class SearchChipViewManager {
         final int size = mChipGroup.getChildCount();
         if (size <= 1) {
             chipGroup.setVisibility(View.GONE);
+            View parent = (View) chipGroup.getParent();
+            if (parent != null) {
+                parent.setVisibility(View.GONE);
+                View grandParent = (View) parent.getParent();
+                if (grandParent != null) {
+                    grandParent.setVisibility(View.GONE);
+                }
+            }
             return;
         }
 
-        chipGroup.setVisibility(View.VISIBLE);
+        chipGroup.setVisibility(View.GONE);
+        View parent = (View) chipGroup.getParent();
+        if (parent != null) {
+            parent.setVisibility(View.GONE);
+            View grandParent = (View) parent.getParent();
+            if (grandParent != null) {
+                grandParent.setVisibility(View.GONE);
+            }
+        }
         chipGroup.removeAllViews();
         final LayoutInflater inflater = LayoutInflater.from(chipGroup.getContext());
         for (int i = 0; i < size; i++) {

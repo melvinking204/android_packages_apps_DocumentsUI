@@ -117,7 +117,7 @@ public class SearchFragment extends Fragment {
         mHistoryList = SearchHistoryManager.getInstance(
                 getContext().getApplicationContext()).getHistoryList(currentQuery);
 
-        mSearchViewManager.bindChips(mSearchChipGroup);
+        mSearchViewManager.bindChips(mSearchChipGroup); mSearchChipGroup.setVisibility(View.GONE); View parent = (View) mSearchChipGroup.getParent(); if (parent != null) { parent.setVisibility(View.GONE); }
         if (mSearchChipGroup.getVisibility() == View.VISIBLE) {
             for (int i = 0, size = mSearchChipGroup.getChildCount(); i < size; i++) {
                 mSearchChipGroup.getChildAt(i).setOnClickListener(this::onChipClicked);
