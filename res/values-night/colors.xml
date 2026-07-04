@@ -37,4 +37,5 @@
     <color name="fragment_pick_active_text_color">#202124</color> <!-- Grey 900 -->
 
     <color name="search_chip_text_selected_color">@android:color/black</color>
+    <color name="top_bar_background">#2C2C2C</color>
 </resources>
