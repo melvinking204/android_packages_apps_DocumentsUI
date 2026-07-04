@@ -451,7 +451,7 @@ public class RootsFragment extends Fragment {
 
             if (root.isExternalStorageHome()) {
                 // No-op.
-            } else if (hideMediaRoots
+            } else if (root.isVideos() || root.isAudio()) { Log.d(TAG, "Hiding " + root); } else if (hideMediaRoots
                     && (root.isImages() || root.isVideos()
                     || root.isDocuments()
                     || root.isAudio())) {
