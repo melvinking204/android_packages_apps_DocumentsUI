@@ -198,5 +198,5 @@ android_app {
         true: "31",
         default: "30",
     }),
-    updatable: true,
+    updatable: true, target_sdk_version: "33",
 }
