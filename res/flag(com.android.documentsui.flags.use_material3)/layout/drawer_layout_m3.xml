@@ -36,7 +36,7 @@
             android:layout_height="match_parent"
             android:orientation="vertical"
             android:paddingTop="@dimen/main_container_padding_top"
-            android:background="?attr/colorSurfaceBright">
+            android:background="@color/top_bar_background">
 
             <!-- Main list area (file list/grid or search results), full height -->
             <FrameLayout
@@ -85,7 +85,7 @@
                     android:id="@+id/horizontal_breadcrumb"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:background="?attr/colorSurfaceBright"
+                    android:background="@color/top_bar_background"
                     android:paddingHorizontal="@dimen/breadcrumb_padding_horizontal" />
 
                 <androidx.coordinatorlayout.widget.CoordinatorLayout
