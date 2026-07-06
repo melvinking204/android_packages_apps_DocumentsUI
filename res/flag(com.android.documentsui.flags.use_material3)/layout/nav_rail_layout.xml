@@ -94,6 +94,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="?attr/actionBarSize"
                             android:layout_marginTop="@dimen/action_bar_margin_m3"
+                            android:background="@color/actual_top_bar_background"
                             android:touchscreenBlocksFocus="false">
 
                             <com.google.android.material.textview.MaterialTextView
@@ -124,7 +125,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="?attr/actionBarSize"
                             android:touchscreenBlocksFocus="false"
-                            android:background="?attr/colorSurfaceBright"
+                            android:background="@color/actual_top_bar_background"
                             android:visibility="gone"/>
 
                     </FrameLayout>

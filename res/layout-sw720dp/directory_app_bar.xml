@@ -20,14 +20,14 @@
     android:id="@+id/app_bar"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="?android:attr/colorBackground">
+    android:background="@color/actual_top_bar_background">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?android:attr/actionBarSize"
         android:layout_margin="@dimen/search_bar_margin"
-        android:background="?android:attr/colorBackground"
+        android:background="@color/actual_top_bar_background"
         android:theme="?actionBarTheme"
         android:popupTheme="?actionBarPopupTheme"
         android:elevation="3dp"

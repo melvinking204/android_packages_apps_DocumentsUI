@@ -55,7 +55,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:touchscreenBlocksFocus="false"
-            android:background="@color/top_bar_background"
+            android:background="@color/actual_top_bar_background"
             app:layout_collapseMode="pin">
 
             <com.google.android.material.textview.MaterialTextView
@@ -86,7 +86,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:touchscreenBlocksFocus="false"
-            android:background="@color/top_bar_background"
+            android:background="@color/actual_top_bar_background"
             android:visibility="gone"
             app:layout_collapseMode="pin"/>
 

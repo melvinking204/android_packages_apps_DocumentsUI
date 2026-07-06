@@ -38,4 +38,5 @@
 
     <color name="search_chip_text_selected_color">@android:color/black</color>
     <color name="top_bar_background">#2C2C2C</color>
+    <color name="actual_top_bar_background">#383838</color>
 </resources>

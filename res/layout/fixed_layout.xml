@@ -34,7 +34,7 @@
             android:layout_width="match_parent"
             android:layout_height="?android:attr/actionBarSize"
             android:layout_margin="@dimen/search_bar_margin"
-            android:background="@color/top_bar_background"
+            android:background="@color/actual_top_bar_background"
             android:elevation="3dp"
             android:theme="?actionBarTheme"
             android:popupTheme="?actionBarPopupTheme"

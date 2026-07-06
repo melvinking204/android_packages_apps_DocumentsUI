@@ -63,6 +63,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="?attr/actionBarSize"
                         android:layout_marginTop="@dimen/action_bar_margin_m3"
+                        android:background="@color/actual_top_bar_background"
                         android:touchscreenBlocksFocus="false">
 
                         <com.google.android.material.textview.MaterialTextView
@@ -81,7 +82,7 @@
                         <TextView
                             android:id="@+id/searchbar_title"
                             android:layout_width="match_parent"
-                            android:layout_height="?android:attr/actionBarSize"
+                            android:layout_height="?attr/actionBarSize"
                             android:gravity="center_vertical"
                             android:text="@string/search_bar_hint"
                             android:textAppearance="@style/SearchBarTitle" />
@@ -93,7 +94,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="?attr/actionBarSize"
                         android:touchscreenBlocksFocus="false"
-                        android:background="@color/top_bar_background"
+                        android:background="@color/actual_top_bar_background"
                         android:visibility="gone"/>
 
                 </FrameLayout>

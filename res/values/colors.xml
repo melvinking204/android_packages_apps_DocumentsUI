@@ -69,5 +69,6 @@
   <color name="fragment_pick_active_text_color">@android:color/white</color>
 
   <color name="search_chip_text_selected_color">@android:color/white</color>
-    <color name="top_bar_background">#F0F0F0</color>
+  <color name="top_bar_background">#F0F0F0</color>
+  <color name="actual_top_bar_background">#E0E0E0</color>
 </resources>
