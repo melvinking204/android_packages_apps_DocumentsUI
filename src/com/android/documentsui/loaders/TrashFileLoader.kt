@@ -129,7 +129,7 @@ class TrashFileLoader(
 
         /** Returns the URI for querying trashed documents for the given authority. */
         override fun getQueryUri(rootInfo: RootInfo): Uri {
-            return DocumentsContract.buildTrashDocumentsUri(authority)
+            return DocumentsContract.buildTrashDocumentsUri(rootInfo.authority, rootInfo.rootId)
         }
 
         override fun generateResultCursor(

@@ -624,6 +624,11 @@ public class RootsFragment extends Fragment {
                     continue;
                 }
 
+                // Add this block to hide the legacy AOSP music picker
+                if ("com.android.music".equals(packageName)) {
+                    continue;
+                }
+
                 if (!myPackageName.equals(packageName)
                         && !TextUtils.equals(excludePackage, packageName)) {
                     UserPackage userPackage = new UserPackage(userId, packageName);
